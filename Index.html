@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventario con vectores</title>
+</head>
+<body>
+    <div id="App">
+        <form>
+            <label for="txtCod">
+                Codigo:<input type="number" id="txtCod">
+            </label>
+            <label for="txtNom">
+                Nombre:<input type="text" id="txtNom">
+            </label>
+            <label for="txtCant">
+                Cantidad:<input type="number" id="txtCant">
+            </label>
+            <label for="txtCost">
+                Costo:<input type="number" id="txtCost">
+            </label>
+            <button type="button" id="BtnAdd">Agregar</button>
+            <button type="button" id="BtnAddInicio">Agregar al Inicio</button>
+            <button type="button" id="BtnDel">Borrar</button>
+            <button type="button" id="BtnList">Listar</button>
+            <button type="reset" id="BtnCancelar">Cancelar</button>
+            <br><br>
+            <label for="code">
+                Por codigo:<input type="number" id="code">
+            </label>
+            <button type="button" id="BtnBuscar">Buscar</button>
+            <br><br>
+            <button type="button" id="BtnExtraer">Extraer Primero</button>
+            <br><br>
+            <label for="Pos">
+                Posicion para insertar:<input type="number" id="Pos">
+            </label>
+            <button type="button" id="BtnInsertar">Insertar</button>
+        </form>
+        <div id="detalles"></div>
+    </div>
+
+    <script src="Producto.js"></script>
+    <script src="Inventario.js"></script>
+    <script src="App.js"></script>
+</body>
+</html>
